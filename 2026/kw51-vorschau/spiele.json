@@ -1,0 +1,72 @@
+[
+  {
+    "datum": "2026-12-19",
+    "zeit": "09:22",
+    "team": "B-Jugend",
+    "wettbewerb": "Hallen-Bezirksturnier",
+    "art": "HM",
+    "heim": "SGM FC Schelklingen-Alb",
+    "gast": "SGM SV Oberdischingen / Donau-Riss",
+    "tore_heim": null,
+    "tore_gast": null,
+    "status": null,
+    "ort": "Halle, Schulsporthalle, Von-Hünefeld-Str., 89284 Pfaffenhofen a.d.Roth",
+    "url": "https://www.fussball.de/spiel/sgm-fc-schelklingen-alb-schmiechtal-schelklingen-hausen-sgm-sv-oberdischingen-donau-riss/-/spiel/032CNDL514000000VS5489BUVV5V31CI"
+  },
+  {
+    "datum": "2026-12-19",
+    "zeit": "09:55",
+    "team": "B-Jugend",
+    "wettbewerb": "Hallen-Bezirksturnier",
+    "art": "HM",
+    "heim": "TSV Blaustein I",
+    "gast": "SGM FC Schelklingen-Alb",
+    "tore_heim": null,
+    "tore_gast": null,
+    "status": null,
+    "ort": "Halle, Schulsporthalle, Von-Hünefeld-Str., 89284 Pfaffenhofen a.d.Roth",
+    "url": "https://www.fussball.de/spiel/tsv-blaustein-i-sgm-fc-schelklingen-alb-schmiechtal-schelklingen-hausen/-/spiel/032CNDL55C000000VS5489BUVV5V31CI"
+  },
+  {
+    "datum": "2026-12-19",
+    "zeit": "10:17",
+    "team": "B-Jugend",
+    "wettbewerb": "Hallen-Bezirksturnier",
+    "art": "HM",
+    "heim": "SGM FC Schelklingen-Alb",
+    "gast": "SGM SSV Ehingen-Süd / Winkel",
+    "tore_heim": null,
+    "tore_gast": null,
+    "status": null,
+    "ort": "Halle, Schulsporthalle, Von-Hünefeld-Str., 89284 Pfaffenhofen a.d.Roth",
+    "url": "https://www.fussball.de/spiel/sgm-fc-schelklingen-alb-schmiechtal-schelklingen-hausen-sgm-ssv-ehingen-sued-winkel/-/spiel/032CNDL56O000000VS5489BUVV5V31CI"
+  },
+  {
+    "datum": "2026-12-19",
+    "zeit": "10:39",
+    "team": "B-Jugend",
+    "wettbewerb": "Hallen-Bezirksturnier",
+    "art": "HM",
+    "heim": "SGM FC Schelklingen-Alb",
+    "gast": "TSV Neu-Ulm III",
+    "tore_heim": null,
+    "tore_gast": null,
+    "status": null,
+    "ort": "Halle, Schulsporthalle, Von-Hünefeld-Str., 89284 Pfaffenhofen a.d.Roth",
+    "url": "https://www.fussball.de/spiel/sgm-fc-schelklingen-alb-schmiechtal-schelklingen-hausen-tsv-neu-ulm-iii/-/spiel/032CNDL584000000VS5489BUVV5V31CI"
+  },
+  {
+    "datum": "2026-12-19",
+    "zeit": "11:23",
+    "team": "B-Jugend",
+    "wettbewerb": "Hallen-Bezirksturnier",
+    "art": "HM",
+    "heim": "TSV Neu-Ulm IV",
+    "gast": "SGM FC Schelklingen-Alb",
+    "tore_heim": null,
+    "tore_gast": null,
+    "status": null,
+    "ort": "Halle, Schulsporthalle, Von-Hünefeld-Str., 89284 Pfaffenhofen a.d.Roth",
+    "url": "https://www.fussball.de/spiel/tsv-neu-ulm-iv-sgm-fc-schelklingen-alb-schmiechtal-schelklingen-hausen/-/spiel/032CNDL5B8000000VS5489BUVV5V31CI"
+  }
+]
